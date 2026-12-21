@@ -4,7 +4,7 @@ import sys
 
 from mcprack_client.cli import run_cli
 
-from .paths import cursor_config_path
+from .paths import cursor_config_path, cursor_skills_dir
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -16,6 +16,7 @@ def main(argv: list[str] | None = None) -> int:
         servers_key="mcpServers",
         resolve_config_path=cursor_config_path,
         argv=argv,
+        resolve_skills_dir=cursor_skills_dir,
     )
 
 

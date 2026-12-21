@@ -38,3 +38,8 @@ def cursor_config_path() -> Path:
         if path.is_file():
             return path
     return candidates[0]
+
+
+def cursor_skills_dir() -> Path:
+    # Not ~/.cursor/skills-cursor, which is Cursor's own.
+    return _home() / ".cursor" / "skills"

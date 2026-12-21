@@ -27,6 +27,15 @@ Default target (Linux): `~/.config/Cursor/User/mcp.json` (falls back to
 Only the `mcpServers` key is updated; local-only servers are preserved unless
 you pass `--replace`.
 
+## Agent Skills
+
+`sync` also writes the skills you selected in mcprack into `~/.cursor/skills`.
+A skill directory you made yourself is never overwritten or removed; only the
+skills mcprack put there are. Skip skills with `sync --no-skills`.
+
+Scripts inside skills are programs your agent may run, so they are synced only
+after `mcprack-sync-cursor configure --allow-skill-scripts` on that machine.
+
 ## Timer
 
 ```bash
