@@ -21,8 +21,8 @@ def _candidates() -> list[Path]:
     if sys.platform == "win32":
         appdata = os.environ.get("APPDATA", str(home / "AppData" / "Roaming"))
         return [
-            Path(appdata) / "Cursor" / "User" / "mcp.json",
             home / ".cursor" / "mcp.json",
+            Path(appdata) / "Cursor" / "User" / "mcp.json",
         ]
     xdg = Path(os.environ.get("XDG_CONFIG_HOME", str(home / ".config")))
     return [
